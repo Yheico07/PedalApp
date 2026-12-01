@@ -1,0 +1,57 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="N4SoYorvplqM3ehhes15">
+    <mxGraphModel dx="1704" dy="895" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="5F7hkWw4az0hkCFMuoAV-2" edge="1" parent="1" source="5F7hkWw4az0hkCFMuoAV-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="433" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5F7hkWw4az0hkCFMuoAV-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=18;" value="ARQUITECTURA PEDALAPP" vertex="1">
+          <mxGeometry height="30" width="246" x="310" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="5F7hkWw4az0hkCFMuoAV-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Arquitectura En Capas&amp;nbsp;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="240" x="313" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="5F7hkWw4az0hkCFMuoAV-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="120" width="386" x="254" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="5F7hkWw4az0hkCFMuoAV-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="" vertex="1">
+          <mxGeometry height="110" width="386" x="260" y="354" as="geometry" />
+        </mxCell>
+        <mxCell id="5F7hkWw4az0hkCFMuoAV-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="" vertex="1">
+          <mxGeometry height="110" width="386" x="260" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="5F7hkWw4az0hkCFMuoAV-8" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;FRONTENT&lt;/h1&gt;&lt;div&gt;&lt;strong&gt;React + TypeScript&lt;/strong&gt;&lt;/div&gt;&lt;p&gt;Interfaz de usuario · JavaScript/TypeScript&lt;/p&gt;" vertex="1">
+          <mxGeometry height="110" width="350" x="260" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="5F7hkWw4az0hkCFMuoAV-9" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;BACKEND&lt;/span&gt;&lt;/h1&gt;&lt;div&gt;&lt;strong&gt;Java + Spring Boot&lt;/strong&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;/span&gt;&lt;/div&gt;&lt;p&gt;API REST · Lógica de negocio · Seguridad&lt;/p&gt;" vertex="1">
+          <mxGeometry height="110" width="350" x="260" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="5F7hkWw4az0hkCFMuoAV-10" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;BASE DE DATOS&lt;/h1&gt;&lt;div&gt;&lt;strong style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;PostgreSQL + PostGIS&lt;/strong&gt;&lt;/div&gt;&lt;div&gt;Persistencia de información geográfica y relacional&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="350" x="260" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="5F7hkWw4az0hkCFMuoAV-11" edge="1" parent="1" source="5F7hkWw4az0hkCFMuoAV-3" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.463;entryY=-0.039;entryDx=0;entryDy=0;entryPerimeter=0;" target="5F7hkWw4az0hkCFMuoAV-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-60" y="460" as="sourcePoint" />
+            <mxPoint x="-10" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5F7hkWw4az0hkCFMuoAV-12" edge="1" parent="1" source="5F7hkWw4az0hkCFMuoAV-8" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.528;exitY=1.062;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.528;entryY=0.018;entryDx=0;entryDy=0;entryPerimeter=0;" target="5F7hkWw4az0hkCFMuoAV-9" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-60" y="460" as="sourcePoint" />
+            <mxPoint x="-10" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5F7hkWw4az0hkCFMuoAV-13" edge="1" parent="1" source="5F7hkWw4az0hkCFMuoAV-9" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.552;exitY=1.037;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.559;entryY=-0.002;entryDx=0;entryDy=0;entryPerimeter=0;" target="5F7hkWw4az0hkCFMuoAV-10" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-60" y="460" as="sourcePoint" />
+            <mxPoint x="-10" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

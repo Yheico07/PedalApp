@@ -1,0 +1,40 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="GtvJihJR97pJymQuvw_Y">
+    <mxGraphModel dx="2531" dy="895" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="QdTIJ2Dvdpl_ruscx74w-1" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;strong&gt;Diagrama C4 -CONTENEDORES DE PEDALAPP&lt;/strong&gt;&lt;/h1&gt;" vertex="1">
+          <mxGeometry height="50" width="610" x="-718" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="QdTIJ2Dvdpl_ruscx74w-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="" vertex="1">
+          <mxGeometry height="60" width="158" x="-718" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="QdTIJ2Dvdpl_ruscx74w-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="" vertex="1">
+          <mxGeometry height="60" width="158" x="-480" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="QdTIJ2Dvdpl_ruscx74w-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="" vertex="1">
+          <mxGeometry height="60" width="158" x="-240" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="QdTIJ2Dvdpl_ruscx74w-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="USUARIO" vertex="1">
+          <mxGeometry height="30" width="60" x="-669" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="QdTIJ2Dvdpl_ruscx74w-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ADMINISTRADOR&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="60" x="-431" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="QdTIJ2Dvdpl_ruscx74w-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="NAVEGADOR" vertex="1">
+          <mxGeometry height="30" width="60" x="-191" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="QdTIJ2Dvdpl_ruscx74w-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ciclista" vertex="1">
+          <mxGeometry height="30" width="60" x="-669" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="QdTIJ2Dvdpl_ruscx74w-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Gestion del sistema&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="110" x="-450" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="QdTIJ2Dvdpl_ruscx74w-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Text" vertex="1">
+          <mxGeometry height="30" width="60" x="-191" y="220" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

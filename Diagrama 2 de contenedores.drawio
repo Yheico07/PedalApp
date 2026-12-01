@@ -1,0 +1,136 @@
+<mxfile host="Electron">
+  <diagram name="Página-1" id="mNVLR0voYmfFFyMB4IQ1">
+    <mxGraphModel dx="3265" dy="1450" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="bhuZlMM081ZVxT2wlyKc-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;SISTEMA PEDALAPP&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="240" x="-533" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="bhuZlMM081ZVxT2wlyKc-2" parent="1" style="shape=mermaidPerson;perimeter=mermaidPersonPerimeter;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="" vertex="1">
+          <mxGeometry height="140" width="130" x="-710" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="5Eyts5smt4EmbIWOVe5y-13" edge="1" parent="1" source="bhuZlMM081ZVxT2wlyKc-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.25;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="bhuZlMM081ZVxT2wlyKc-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5Eyts5smt4EmbIWOVe5y-14" connectable="0" parent="5Eyts5smt4EmbIWOVe5y-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Planifica rutas, navega y reporta incidentes" vertex="1">
+          <mxGeometry relative="1" x="-0.2426" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bhuZlMM081ZVxT2wlyKc-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="USUARIO&amp;nbsp;&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;CICLISTA&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="-675" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="bhuZlMM081ZVxT2wlyKc-11" edge="1" parent="1" source="bhuZlMM081ZVxT2wlyKc-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.69;exitY=1.007;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" x="0.4825" as="geometry">
+            <mxPoint x="-400" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bhuZlMM081ZVxT2wlyKc-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="" vertex="1">
+          <mxGeometry height="100" width="200" x="-513" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="bhuZlMM081ZVxT2wlyKc-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="100" width="200" x="-293" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="5Eyts5smt4EmbIWOVe5y-15" edge="1" parent="1" source="bhuZlMM081ZVxT2wlyKc-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="bhuZlMM081ZVxT2wlyKc-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5Eyts5smt4EmbIWOVe5y-16" connectable="0" parent="5Eyts5smt4EmbIWOVe5y-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Gestiona usuarios y modera reportes" vertex="1">
+          <mxGeometry relative="1" x="-0.3209" y="4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bhuZlMM081ZVxT2wlyKc-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;p&gt;&lt;strong&gt;Administrador&lt;/strong&gt;&lt;/p&gt;Gestión del sistema" vertex="1">
+          <mxGeometry height="30" width="120" x="-470" y="195" as="geometry" />
+        </mxCell>
+        <mxCell id="bhuZlMM081ZVxT2wlyKc-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;p&gt;&lt;strong&gt;Navegador&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Acceso web&lt;/p&gt;" vertex="1">
+          <mxGeometry height="30" width="120" x="-253" y="195" as="geometry" />
+        </mxCell>
+        <mxCell id="bhuZlMM081ZVxT2wlyKc-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;HTTPS&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="-430" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="bhuZlMM081ZVxT2wlyKc-14" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="810" width="810" x="-805" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="bhuZlMM081ZVxT2wlyKc-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;PEDALAPP&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="-430" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="bhuZlMM081ZVxT2wlyKc-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="230" width="597" x="-690" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="bhuZlMM081ZVxT2wlyKc-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="" vertex="1">
+          <mxGeometry height="230" width="597" x="-683.5" y="633" as="geometry" />
+        </mxCell>
+        <mxCell id="bhuZlMM081ZVxT2wlyKc-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="" vertex="1">
+          <mxGeometry height="230" width="597" x="-683.5" y="905" as="geometry" />
+        </mxCell>
+        <mxCell id="5Eyts5smt4EmbIWOVe5y-5" edge="1" parent="1" source="bhuZlMM081ZVxT2wlyKc-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="bhuZlMM081ZVxT2wlyKc-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5Eyts5smt4EmbIWOVe5y-6" connectable="0" parent="5Eyts5smt4EmbIWOVe5y-5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Carga mapas base" vertex="1">
+          <mxGeometry relative="1" x="0.6671" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bhuZlMM081ZVxT2wlyKc-24" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;BLOQUE1- FRONTED&lt;/h1&gt;&lt;div&gt;PWA&amp;nbsp;&lt;strong style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;React + Vite + Typescript&lt;/strong&gt;&lt;/div&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Leaflet&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Geolocation API&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Web Speech API&lt;/p&gt;&lt;/li&gt;&lt;li style=&quot;&quot;&gt;&lt;p style=&quot;&quot;&gt;Service Worker / PWA&lt;/p&gt;Interfaz, mapas, ubicación e indicaciones por voz.&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="200" width="517" x="-650" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="bhuZlMM081ZVxT2wlyKc-25" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;BLOQUE2- BACKEND&lt;/h1&gt;&lt;div&gt;Java + Spring Boot&amp;nbsp;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;ul&gt;&lt;li&gt;&lt;p style=&quot;&quot;&gt;API REST&amp;nbsp;(Spring Web)&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;WebSocket.(Spring)&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p style=&quot;&quot;&gt;JWT&amp;nbsp;(Spring Security)&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p style=&quot;&quot;&gt;Lógica de negocio&lt;/p&gt;Autenticación, navegación, recorridos, incidentes y comunicación en tiempo real&amp;nbsp;WebSocket.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="230" width="517" x="-658.5" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="bhuZlMM081ZVxT2wlyKc-26" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;BLOQUE3- BASE DE DATOS&lt;/h1&gt;&lt;div&gt;&lt;strong&gt;PostgreSQL + PostGIS&lt;/strong&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;ul style=&quot;&quot;&gt;&lt;li style=&quot;&quot;&gt;&lt;ul style=&quot;&quot;&gt;&lt;li style=&quot;&quot;&gt;&lt;p style=&quot;&quot;&gt;Usuarios y bicicletas&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p style=&quot;&quot;&gt;Rutas y recorridos&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p style=&quot;&quot;&gt;Ubicaciones compartidas&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p style=&quot;&quot;&gt;Reportes y validaciones&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p style=&quot;&quot;&gt;Infraestructura ciclista&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p style=&quot;&quot;&gt;Información geográfica y zonas de riesgo&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="240" width="517" x="-648.5" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="bhuZlMM081ZVxT2wlyKc-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=15;" value="&lt;strong&gt;Servicios externos&lt;/strong&gt;" vertex="1">
+          <mxGeometry height="30" width="140" x="100" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="bhuZlMM081ZVxT2wlyKc-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="API REST (HTTPS) / WebSockets" vertex="1">
+          <mxGeometry height="30" width="220" x="-501.5" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="bhuZlMM081ZVxT2wlyKc-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Consultas y operaciones espaciales" vertex="1">
+          <mxGeometry height="30" width="250" x="-501.5" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="bhuZlMM081ZVxT2wlyKc-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="90" width="220" x="140" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="bhuZlMM081ZVxT2wlyKc-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="90" width="220" x="550" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="bhuZlMM081ZVxT2wlyKc-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;p&gt;&lt;strong&gt;OpenStreetMap&lt;/strong&gt;&lt;/p&gt;Datos cartográficos" vertex="1">
+          <mxGeometry height="30" width="140" x="180" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="bhuZlMM081ZVxT2wlyKc-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;p&gt;&lt;strong&gt;OSRM / GraphHopper&lt;/strong&gt;&lt;/p&gt;Cálculo de rutas" vertex="1">
+          <mxGeometry height="30" width="150" x="590" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="bhuZlMM081ZVxT2wlyKc-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="140" width="500" x="220" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="bhuZlMM081ZVxT2wlyKc-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;p&gt;&lt;strong&gt;IDECA / IDU – Bogotá&lt;/strong&gt;&lt;/p&gt;Infraestructura ciclista" vertex="1">
+          <mxGeometry height="30" width="270" x="335" y="295" as="geometry" />
+        </mxCell>
+        <mxCell id="5Eyts5smt4EmbIWOVe5y-1" edge="1" parent="1" source="bhuZlMM081ZVxT2wlyKc-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.877;entryY=1.011;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="bhuZlMM081ZVxT2wlyKc-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5Eyts5smt4EmbIWOVe5y-2" connectable="0" parent="5Eyts5smt4EmbIWOVe5y-1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Solicita cálculo de rutas" vertex="1">
+          <mxGeometry relative="1" x="-0.2152" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5Eyts5smt4EmbIWOVe5y-3" edge="1" parent="1" source="bhuZlMM081ZVxT2wlyKc-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0.596;entryY=0.996;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="bhuZlMM081ZVxT2wlyKc-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5Eyts5smt4EmbIWOVe5y-4" connectable="0" parent="5Eyts5smt4EmbIWOVe5y-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Consulta o sincroniza infraestructura ciclista" vertex="1">
+          <mxGeometry relative="1" x="-0.4751" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5Eyts5smt4EmbIWOVe5y-7" edge="1" parent="1" source="bhuZlMM081ZVxT2wlyKc-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.525;entryY=0.308;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="bhuZlMM081ZVxT2wlyKc-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5Eyts5smt4EmbIWOVe5y-12" edge="1" parent="1" source="bhuZlMM081ZVxT2wlyKc-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.435;entryY=1.321;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="bhuZlMM081ZVxT2wlyKc-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
